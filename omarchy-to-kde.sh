@@ -7,7 +7,7 @@ echo "updating omarchy"
 omarchy update
 
 echo "making config backup"
-sudo cp /etc/greetd/config.toml /etc/greetd/config.toml.bak
+sudo cp -n /etc/greetd/config.toml /etc/greetd/config.toml.bak
 
 
 # installs kde and if you want all apps
@@ -26,6 +26,9 @@ KDE_BASE=(
 	powerdevil spectacle xdg-desktop-portal-kde nano glxinfo ark plasma-systemmonitor
 )
 sudo pacman -S --needed --noconfirm "${KDE_BASE[@]}" "${KDE_EXTRA[@]}"
+
+sudo pacman -S --needed --noconfirm ntfsprogs konsole partitionmanager
+
 
 #removes preinstalls
 echo "removing preinstalls"
