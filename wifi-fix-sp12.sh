@@ -13,4 +13,4 @@ cd ~/bd
 sudo cp "bus=pci,vendor=17cb,device=1107,subsystem-vendor=17cb,subsystem-device=3378,qmi-chip-id=2,qmi-board-id=255.bin" /lib/firmware/ath12k/WCN7850/hw2.0/board.bin
 ls -l /lib/firmware/ath12k/WCN7850/hw2.0/board.bin
 
-echo "Done. Reboot to apply"
+echo "Done. Reboot for wifi!"
