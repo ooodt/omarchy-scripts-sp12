@@ -39,4 +39,3 @@ echo "Starting waydroid-container..."
 sudo systemctl enable --now waydroid-container
 
 echo "Done! Launch Waydroid with: waydroid show-full-ui"
-done
