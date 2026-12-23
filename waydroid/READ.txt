@@ -1,0 +1,5 @@
+Please note:
+
+webview does not work waydroid on arm64. This means apps that use webview will not display anything, This also include logging into your google account with google play services or microg.
+
+Please also keep the trackpad-loginfix script and a usb keyboard ready as when testing this broke logging with the trackpad. To play it safe run the script after install and uninstall.
